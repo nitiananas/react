@@ -3,7 +3,7 @@ import { Route, Routes } from 'react-router'
 import Home from '../pages/Home'
 import About from '../pages/About'
 import Products from '../pages/Products'
-import ProductDetail from '../pages/ProductDetail'
+import ProductDetail from '../'
 import ProtectedRoutes from './ProtectedRoutes'
 
 const Routing = () => {
